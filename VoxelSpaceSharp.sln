@@ -5,12 +5,18 @@ VisualStudioVersion = 14.0.25420.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoxelSpaceSharp", "VoxelSpaceSharp.csproj", "{AF3671F2-7D7F-4905-8CF4-86DAFA369CE5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoxelSpaceLab", "VoxelSpaceLab\VoxelSpaceLab.csproj", "{ED31A421-9CF9-405F-A7D3-086C2B57D139}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED31A421-9CF9-405F-A7D3-086C2B57D139}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED31A421-9CF9-405F-A7D3-086C2B57D139}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED31A421-9CF9-405F-A7D3-086C2B57D139}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED31A421-9CF9-405F-A7D3-086C2B57D139}.Release|Any CPU.Build.0 = Release|Any CPU
 		{AF3671F2-7D7F-4905-8CF4-86DAFA369CE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{AF3671F2-7D7F-4905-8CF4-86DAFA369CE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AF3671F2-7D7F-4905-8CF4-86DAFA369CE5}.Release|Any CPU.ActiveCfg = Release|Any CPU

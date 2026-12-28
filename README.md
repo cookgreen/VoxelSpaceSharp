@@ -14,3 +14,9 @@ Mouse Wheel Forward/Backward - FOV Depth
 ## Credit
 
 Inspired by https://github.com/s-macke/VoxelSpace/
+
+## VoxelSpace Lab
+
+[VoxelSpace Lab](VoxelSpaceLab/) is a second C# WinForms project in the solution. It turns layered color, thickness and optional depth-offset maps into standalone meshes. Set **VoxelSpaceLab** as the startup project to explore the tank and submarine samples. The original terrain viewer remains the first project.
+
+[![Kestrel 101 rendered by the C# software rasterizer](VoxelSpaceLab/Previews/Kestrel101.png)](VoxelSpaceLab/)
